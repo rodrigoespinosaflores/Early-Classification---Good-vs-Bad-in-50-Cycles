@@ -1,24 +1,16 @@
-# Compiled class file
-*.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
+# Heavy original data - DO NOT upload
+data/
+*.mat
 *.zip
-*.tar.gz
-*.rar
+*.csv
+*.db
+*.sqlite3
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# Python
+__pycache__/
+venv_batteries/
+.venv/
+*.pyc
+
+# OS
+.DS_Store
