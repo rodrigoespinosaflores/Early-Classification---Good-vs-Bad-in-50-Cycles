@@ -3,8 +3,10 @@
 In a factory you can't wait 4 months to know if a cell is bad.
 I wanted to know in 50 cycles if a cell was going to live long or die early.
 
-## Data
-Severson et al., 2019 - 3 batches, LFP / graphite.
+Download the 3 .mat files from https://data.matr.io/1/projects/5c48dd2bc625d700019f3204 and put them in data/:
+2017-05-12_batchdata_updated_struct_errorcorrect.mat
+2017-06-30_batchdata_updated_struct_errorcorrect.mat
+2018-04-12_batchdata_updated_struct_errorcorrect.mat
 
 ## What I did
 I turned prediction into classification. I don't need the exact cycle life, I need to know if I should keep the cell or throw it away.
@@ -40,7 +42,7 @@ Confusion matrix:
 
 | File | What it does | 
 | --- | --- | 
-| early-classification.ipynb | Features 50 cycles, Random Forest, confusion matrix | 
+| battery-cell-classifier.ipynb | Features 50 cycles, Random Forest, confusion matrix | 
 | confusion_matrix.png | Good vs Bad, test set | 
 | requirements.txt | pandas, numpy, scikit-learn, matplotlib, h5py | 
 
