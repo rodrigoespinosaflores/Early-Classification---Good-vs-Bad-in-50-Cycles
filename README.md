@@ -47,4 +47,4 @@ Confusion matrix:
 ## How to run
 
 pip install -r requirements.txt<br>
-jupyter notebook early-classification.ipynb
+jupyter notebook battery-cell-classifier.ipynb
