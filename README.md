@@ -48,5 +48,12 @@ Confusion matrix:
 
 ## How to run
 
-pip install -r requirements.txt<br>
+1. Download the 3 .mat files (see Data above) and put them in `data/`
+2. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+3. Run:
+```bash
 jupyter notebook battery-cell-classifier.ipynb
+```
