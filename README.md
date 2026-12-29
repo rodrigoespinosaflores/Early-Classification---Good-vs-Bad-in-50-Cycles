@@ -3,9 +3,9 @@
 In a factory you can't wait 4 months to know if a cell is bad.
 I wanted to know in 50 cycles if a cell was going to live long or die early.
 
-Download the 3 .mat files from https://data.matr.io/1/projects/5c48dd2bc625d700019f3204 and put them in data/:
-2017-05-12_batchdata_updated_struct_errorcorrect.mat
-2017-06-30_batchdata_updated_struct_errorcorrect.mat
+Download the 3 .mat files from https://data.matr.io/1/projects/5c48dd2bc625d700019f3204 and put them in data/:<br>
+2017-05-12_batchdata_updated_struct_errorcorrect.mat<br>
+2017-06-30_batchdata_updated_struct_errorcorrect.mat<br>
 2018-04-12_batchdata_updated_struct_errorcorrect.mat
 
 ## What I did
